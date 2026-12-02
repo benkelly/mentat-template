@@ -9,15 +9,15 @@
     "deploy": "npm run bundle && wrangler deploy"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "^1.2.4",
+    "@cloudflare/workers-oauth-provider": "^1.4.0",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261114.1",
+    "@cloudflare/workers-types": "^5.20261128.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "wrangler": "^4.162.0"
+    "wrangler": "^4.169.0"
   },
   "private": true,
   "type": "module"
